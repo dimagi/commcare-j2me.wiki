@@ -36,7 +36,7 @@ There are a number of conventions that OpenRosa members follow to enable custom 
     * [Form Model](XFormSpec-Model)
         * [Instances and Data](XFormSpec-Instance)
         * [Binds and Action Handlers](XFormSpec-Binds)
-        * [Localization With "IText"](XFormSpec-Itext)
+        * [Localization With "IText"](XForms Specification: IText)
     * [Form Body](XFormSpec-Model)
         * [Basic Controls](XFormSpec-Controls)
         * [Platform Dependent Controls](XFormSpec-AdvancedControls)
