@@ -26,7 +26,22 @@ Here is a list of major deviations from the W3C recommendations in the OpenRosa 
 
 For more specific deviations and how to handle them, visit the [XForms Deviation](XForms-Deviations) page
 
+## Custom Content
+
+There are a number of conventions that OpenRosa members follow to enable custom or advanced behaviors in forms. Every effort has been made to ensure that these extensions are optional, and fallback gracefully into behavior that is acceptable. These areas should be outlined as necessary in each area of he documentation.
+
 # XForms Specification Outline
 
-* 
+* XForm Document Standard
+** [Form Model](XFormSpec-Model)
+*** [Instances and Data](XFormSpec-Instance)
+*** [Binds and Action Handlers](XFormSpec-Binds)
+*** [Localization With "IText"](XFormSpec-Itext)
+** [Form Body](XFormSpec-Model)
+*** [Basic Controls](XFormSpec-Controls)
+*** [Platform Dependent Controls](XFormSpec-AdvancedControls)
+*** [Groups and Model Hierarchies](XFormSpec-Groups)
+*** [Itemsets](XFormSpec-Itemsets)
+*** [Repeats](XFormSpec-Repeats)
+** [XPath Processing](XFormSpec-XPath)
 
