@@ -33,7 +33,7 @@ There are a number of conventions that OpenRosa members follow to enable custom 
 # XForms Specification Outline
 
 * XForm Document Standard
-** [Form Model](XFormSpec-Model)
+    * [Form Model](XFormSpec-Model)
 *** [Instances and Data](XFormSpec-Instance)
 *** [Binds and Action Handlers](XFormSpec-Binds)
 *** [Localization With "IText"](XFormSpec-Itext)
