@@ -1,5 +1,3 @@
-= Deviations from the XForms spec =
-
 This page contains discrete deviations from the specifications of XForms and the XPath language. It also provides an impression of whether the deviation is intentional or incidental, and what the long-term plan for the deviation is.
 
 Since re-engineering forms around spec changes is a difficult process, changes will be pushed as-many-at-once as possible.
