@@ -71,3 +71,9 @@ Some Commonly supported forms:
 | ----- |------------------------|
 |short|A concise version of text used in an outline or limited space situation|
 
+
+Markdown | Less | Pretty
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
+
