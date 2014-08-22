@@ -12,7 +12,7 @@ OpenRosa XForm documents should follow the namespacing standards outlined by the
 
 ## Philosophy and Intent
 
-OpenRosa XForms are intended to be deployed and integrated into software systems as non-hypertext documents which are used to collect information and create user experiences. 
+OpenRosa XForms are intended to be deployed and integrated into software systems as non-hypertext documents which are used to collect information and create user experiences. This means that many mechanisms which traditionally would be implemented by the HTML layer (like displaying multimedia) are provided with extensions.
 
 Unlike W3C XForms, OpenRosa XForms are intended to be standalone offline document templates. Users will load an XForm template into a compliant platform, enter data, and eventually complete the form after which point it will be processed and submitted by the host application. 
 
