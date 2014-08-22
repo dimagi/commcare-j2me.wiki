@@ -71,4 +71,7 @@ Some Commonly supported forms:
 | key | Description | 
 | ----- |------------------------|
 |short|A concise version of text used in an outline or limited space situation|
+|image|An inline image to be displayed along with text|
+|audio|An audio file to be played or made available to the user to play |
+|video|An video file to be played or made available to the user to play |
 
