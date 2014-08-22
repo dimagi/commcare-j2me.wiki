@@ -4,6 +4,7 @@ Since the W3C XForm standard doesn't define a specific mechanism for localizatio
 
 When using IText, all of the strings that will be displayed to the user are contained in an extended element in the model section of the form. The structure of the IText section is as follows
 
+```xml
 <itext>
 	<translation lang="hin" default="">
 		<text id="child_1-label">
