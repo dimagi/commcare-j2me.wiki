@@ -67,4 +67,7 @@ Note that for maximum compatibility a default value can be provided by defining 
 In addition to normal text, some platforms support defining different ways to display information as text "forms". This is used to integrate multimedia, or to provide potentially different representations of the same information depending on platform resources. For instance, a "short" text form might be used to provide supported platforms with a concise representation of a question where a full display may not be available.
 
 Some Commonly supported forms:
+| key | Description | 
+| ----- |------------------------|
+|short|A concise version of text used in an outline or limited space situation|
 
