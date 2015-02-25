@@ -1,6 +1,8 @@
 XForms Data Models and XPath Query References
 
-==Referencing Data with XPath=
+# Data Models
+
+## Referencing Data with XPath
 
 ==Structure==
 
