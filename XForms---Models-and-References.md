@@ -2,9 +2,9 @@ XForms Data Models and XPath Query References
 
 # Data Models
 
-## Referencing Data with XPath
+# Referencing Data with XPath
 
-==Structure==
+## Structure
 
 An XPath Reference is an expression which refers to data inside of a Data Instance. XPath references (like the data instances) are heirarchical, and are constructed by following a set of "steps". When evaluating the reference, each step is walked down the instance in order to identify one or more nodes. Each of these steps is seperated by a "/" character.
 
@@ -21,22 +21,26 @@ Taking the following instance as an example
 
 In order to refer to the value 'answer', the following XPath Reference would be used.
 
+```
 /data/questions/one
+```
 
 Since the reference _begins_ with the slash character "/" the reference is always walked beginning at the very root of the instance, and the set of steps to be taken is broken out to {data, questions, one}. To evaluate the expression we look at the next step to be taken {(data), questions, one}, and treat that as the walking node. Then we look at the next step {data, (questions), one} and look for a child of the walking node with that name. Once we find one, we repeat the process with the next step until we find the final node {data, questions, (one)} and return its value, which is "answer".
 
-==Relative References and the Evaluation Context==
+## Relative References and the Evaluation Context
 
 Some references are not constructed by walking from the root node.
 
 For Example, review the XPath bind
 
+```
 <bind nodeset="/data/questions/one" calculate="../two"/>
+```
 
 and specifically consider the "calculate" expression used
-
+```
 "../two"
-
+```
 Since this reference does _not_ start with a "/" character, it is referred to as a *relative* reference. This means that when it is evaluated, instead of walking from the root node <data> we will walk from another origin.
 
 All XPath References are followed based on their "Evaluation Context". This provides context for how an expression should be followed, including the "current" node, which is the node where walking should begin. In this case the current node in the expression's evaluation context is
