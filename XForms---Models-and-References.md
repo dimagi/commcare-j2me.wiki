@@ -113,7 +113,7 @@ XPath References are not restricted to one "parent" step. They can be chained as
 ```
 <bind nodeset="/data/questions/group/value" calculate="../../other_group/two"/>
 ```
-following our prevous process, we check the *Evaluation Context* for the current basis for this expression, and its set of steps is
+following our prevous process, we check the *Evaluation Context* for the current anchor for this expression, and its set of steps is
 ```
 /data/questions/group/value -> {data, questions, group, value}
 ```
