@@ -103,6 +103,7 @@ but instead of removing the previous step, the `.` step simply dissapears, to be
 {data, questions, group}
 ```
 One important note: _the actual `.` step itself is optional_, if a reference does not begin with anything other than text (IE: "`group/`" rather than "`/group/`" or "`../group/`") the reference is _evaluated as beginning with a relative "self" step. So the following two binds are equivalent:
+```
 <bind nodeset="/data/questions" calculate="./group"/>
 <bind nodeset="/data/questions" calculate="group"/>
 ```
@@ -550,5 +551,6 @@ Evaluation Context: /data[1]/state[1]/city[1]
 /data[1]/repeated[1]/minimum_population[1]
 
 ```
+
 
 
