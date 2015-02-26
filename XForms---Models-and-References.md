@@ -81,7 +81,7 @@ Another relative reference step is the self step, which is represented by a sing
 ```
 ./two
 ```
-The '`' character doesn't perform any steps when evaluated, but relative references which start with a `.` are evaluated in the same manner as those with parent steps, by appending their reference onto their context reference. So in the (invalid, example only) expression
+The `'` character doesn't perform any steps when evaluated, but relative references which start with a `.` are evaluated in the same manner as those with parent steps, by appending their reference onto their context reference. So in the (invalid, example only) expression
 ```
 <bind nodeset="/data/questions" calculate="./group"/>
 ```
@@ -550,3 +550,5 @@ Evaluation Context: /data[1]/state[1]/city[1]
 /data[1]/repeated[1]/minimum_population[1]
 
 ```
+
+
