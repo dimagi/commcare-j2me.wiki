@@ -25,7 +25,7 @@ In order to refer to the value `answer`, the following XPath Reference would be 
 /data/questions/one
 ```
 
-Since the reference _begins_ with the slash character `/ the reference is always walked beginning at the very root of the instance, and the set of steps to be taken is broken out to `{data, questions, one}`. To evaluate the expression we look at the next step to be taken `{(data), questions, one}`, and treat that as the walking node. Then we look at the next step {data, (questions), one} and look for a child of the walking node with that name. Once we find one, we repeat the process with the next step until we find the final node {data, questions, (one)} and return its value, which is "answer".
+Since the reference _begins_ with the slash character `/` the reference is always walked beginning at the very root of the instance, and the set of steps to be taken is broken out to `{data, questions, one}`. To evaluate the expression we look at the next step to be taken `{(data), questions, one}`, and treat that as the walking node. Then we look at the next step {data, (questions), one} and look for a child of the walking node with that name. Once we find one, we repeat the process with the next step until we find the final node {data, questions, (one)} and return its value, which is "answer".
 
 ## Relative References and the Evaluation Context
 
